@@ -1,4 +1,4 @@
-# AOL Global Acknowledges
+# AOL Desktop Gold Reinstall and Download Current Member or Existing Account PC
 
 <p align="center">
   <img src="https://img.shields.io/badge/AOL-Global%20Acknowledges-1769AA?style=for-the-badge" alt="AOL Global Acknowledges">
@@ -48,7 +48,7 @@ Explore the main help topics below.
 
 ## Featured Guide
 
-### AOL Desktop Gold Reinstall and Download Current Member or Existing Account PC
+### AOL Desktop Gold Reinstall and Download Current Member
 
 Existing AOL Desktop Gold members may need to reinstall the application after changing computers, reinstalling Windows or experiencing software problems.
 
