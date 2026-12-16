@@ -1,13 +1,12 @@
 # AOL Desktop Gold Reinstall and Download Current Member or Existing Account PC
 
-
 <p align="center">
   <a href="https://www.aol.com/products/browsers/desktop-gold/">
-    <img src="https://img.shields.io/badge/VISIT-AOL'S%20OFFICIAL%20PRODUCT%20PAGE-087E8B?style=for-the-badge" alt="Visit AOL's Official Product Page">
+    <img src="https://img.shields.io/badge/VISIT-AOL'S%20OFFICIAL%20PRODUCT%20PAGE-FFC107?style=for-the-badge&labelColor=FFC107&color=FFC107" alt="Visit AOL's Official Product Page">
   </a>
   &nbsp;
   <a href="#help-and-support-guides">
-    <img src="https://img.shields.io/badge/EXPLORE-HELP%20GUIDES-333333?style=for-the-badge" alt="Explore Help Guides">
+    <img src="https://img.shields.io/badge/EXPLORE-HELP%20GUIDES-FFC107?style=for-the-badge&labelColor=FFC107&color=FFC107" alt="Explore Help Guides">
   </a>
 </p>
 
