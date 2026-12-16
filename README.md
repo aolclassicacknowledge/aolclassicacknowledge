@@ -2,12 +2,7 @@
 
 <p align="center">
   <a href="https://www.aol.com/products/browsers/desktop-gold/">
-    <img src="https://img.shields.io/badge/VISIT-AOL'S%20OFFICIAL%20PRODUCT%20PAGE-FFC107?style=for-the-badge&labelColor=FFC107&color=FFC107" alt="Visit AOL's Official Product Page">
-  </a>
-  &nbsp;
-  <a href="#help-and-support-guides">
-    <img src="https://img.shields.io/badge/EXPLORE-HELP%20GUIDES-FFC107?style=for-the-badge&labelColor=FFC107&color=FFC107" alt="Explore Help Guides">
-  </a>
+    <img src="https://img.shields.io/badge/VISIT-AOL'S%20OFFICIAL%20PRODUCT%20PAGE-FFC107?style=for-the-badge&labelColor=FFC107&color=FFC107" alt="Get Started with AOL Gold">
 </p>
 
 <p align="center">
