@@ -2,8 +2,10 @@
 
 <p align="center">
   <a href="https://www.aol.com/products/browsers/desktop-gold/">
-    <img src="https://img.shields.io/badge/VISIT-AOL'S%20OFFICIAL%20PRODUCT%20PAGE-FFC107?style=for-the-badge&labelColor=FFC107&color=FFC107" alt="Get Started with AOL Gold">
+    <img src="https://img.shields.io/badge/GET_STARTED_WITH_AOL_GOLD-FFC107?style=for-the-badge&labelColor=FFC107&color=FFC107" alt="Get Started with AOL Gold">
+  </a>
 </p>
+
 
 <p align="center">
   <strong>Practical Help and Information for AOL Desktop Gold Users</strong>
