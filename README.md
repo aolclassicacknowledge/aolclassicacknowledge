@@ -1,9 +1,14 @@
 # AOL Desktop Gold Reinstall and Download Current Member or Existing Account PC
 
+
 <p align="center">
-  <img src="https://img.shields.io/badge/AOL-Global%20Acknowledges-1769AA?style=for-the-badge" alt="AOL Global Acknowledges">
-  <img src="https://img.shields.io/badge/Resource-Help%20Center-14243B?style=for-the-badge" alt="Help Center">
-  <img src="https://img.shields.io/badge/Guides-Windows%20PC-2673C8?style=for-the-badge" alt="Windows PC">
+  <a href="https://www.aol.com/products/browsers/desktop-gold/">
+    <img src="https://img.shields.io/badge/VISIT-AOL'S%20OFFICIAL%20PRODUCT%20PAGE-087E8B?style=for-the-badge" alt="Visit AOL's Official Product Page">
+  </a>
+  &nbsp;
+  <a href="#help-and-support-guides">
+    <img src="https://img.shields.io/badge/EXPLORE-HELP%20GUIDES-333333?style=for-the-badge" alt="Explore Help Guides">
+  </a>
 </p>
 
 <p align="center">
@@ -15,9 +20,9 @@
 </p>
 
 <p align="center">
-  <a href="https://www.aol.com/products/browsers/desktop-gold/"><strong>VISIT AOL'S OFFICIAL PRODUCT PAGE</strong></a>
-  &nbsp; | &nbsp;
-  <a href="#help-and-support-guides"><strong>EXPLORE HELP GUIDES</strong></a>
+  <img src="https://img.shields.io/badge/AOL-Global%20Acknowledges-1769AA?style=for-the-badge" alt="AOL Global Acknowledges">
+  <img src="https://img.shields.io/badge/Resource-Help%20Center-14243B?style=for-the-badge" alt="Help Center">
+  <img src="https://img.shields.io/badge/Guides-Windows%20PC-2673C8?style=for-the-badge" alt="Windows PC">
 </p>
 
 ---
